@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe KIKUYA | 福岡の隠れ家カフェ — Cozy Cafe in Fukuoka, Japan</title>
+    <meta name="description" content="Cafe KIKUYA — A cozy hidden gem cafe in Fukuoka, Japan. Enjoy hand-drip coffee, homemade lunch plates, and matcha desserts in a warm, inviting atmosphere. English menu available for travelers.">
+    <meta name="keywords" content="cafe, Fukuoka, Japan, coffee, lunch, matcha, カフェ, 福岡, コーヒー, ランチ, 抹茶, travel, tourist">
+    <meta property="og:title" content="Cafe KIKUYA | Fukuoka, Japan">
+    <meta property="og:description" content="A cozy hidden gem cafe in Fukuoka. Hand-drip coffee, homemade lunch, and matcha desserts.">
+    <meta property="og:image" content="images/hero.png">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">KIKUYA</span>
+                <span class="logo-sub">café</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" data-en="About" data-ja="私たちについて">私たちについて</a></li>
+                <li><a href="#menu" data-en="Menu" data-ja="メニュー">メニュー</a></li>
+                <li><a href="#gallery" data-en="Gallery" data-ja="ギャラリー">ギャラリー</a></li>
+                <li><a href="#access" data-en="Access" data-ja="アクセス">アクセス</a></li>
+                <li><a href="#travelers" data-en="For Travelers" data-ja="旅行者の方へ">旅行者の方へ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+                    <span class="lang-icon">🌐</span>
+                    <span class="lang-label" id="langLabel">EN</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge" data-en="Since 2019 — Fukuoka, Japan" data-ja="2019年創業 — 福岡">2019年創業 — 福岡</span>
+            <h1 class="hero-title">
+                <span class="hero-title-line">Cafe</span>
+                <span class="hero-title-line accent">KIKUYA</span>
+            </h1>
+            <p class="hero-subtitle" data-en="A warm sanctuary where handcrafted coffee meets homemade comfort food, tucked away in the heart of Fukuoka." data-ja="福岡の街に佇む、こだわりのハンドドリップコーヒーと手作り料理の温かな隠れ家。">福岡の街に佇む、こだわりのハンドドリップコーヒーと手作り料理の温かな隠れ家。</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary" data-en="View Menu" data-ja="メニューを見る">メニューを見る</a>
+                <a href="#access" class="btn btn-outline" data-en="Find Us" data-ja="アクセス">アクセス</a>
+            </div>
+            <div class="hero-scroll">
+                <span data-en="Scroll to explore" data-ja="スクロールして探索">スクロールして探索</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Our Story" data-ja="私たちの物語">私たちの物語</span>
+                <h2 class="section-title" data-en="A Cup of Warmth in Fukuoka" data-ja="福岡で過ごす、温かな一杯のひととき">福岡で過ごす、温かな一杯のひととき</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <img src="images/counter.png" alt="Cafe KIKUYA interior counter">
+                    <div class="about-image-accent"></div>
+                </div>
+                <div class="about-content reveal">
+                    <p class="about-text" data-en="Since 2019, Cafe KIKUYA has been a beloved retreat for locals and travelers alike in Fukuoka. Our cozy space, filled with warm wooden interiors and the rich aroma of freshly ground coffee beans, invites you to slow down and savor the moment." data-ja="2019年のオープン以来、Cafe KIKUYAは福岡の地元の方々や旅行者に愛される憩いの場所です。温かみのある木の内装と挽きたてのコーヒー豆の豊かな香りに包まれた居心地の良い空間で、ゆっくりとした時間をお過ごしください。">2019年のオープン以来、Cafe KIKUYAは福岡の地元の方々や旅行者に愛される憩いの場所です。温かみのある木の内装と挽きたてのコーヒー豆の豊かな香りに包まれた居心地の良い空間で、ゆっくりとした時間をお過ごしください。</p>
+                    <p class="about-text" data-en="Every cup of coffee is hand-dripped with care, every lunch plate is made from scratch with seasonal local ingredients. Whether you're a Fukuoka local or a traveler exploring Japan, we welcome you with open arms." data-ja="一杯一杯丁寧にハンドドリップしたコーヒー、旬の地元食材を使った手作りのランチプレート。福岡にお住まいの方も、日本を旅する旅行者の方も、心からお迎えいたします。">一杯一杯丁寧にハンドドリップしたコーヒー、旬の地元食材を使った手作りのランチプレート。福岡にお住まいの方も、日本を旅する旅行者の方も、心からお迎えいたします。</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">☕</div>
+                            <div>
+                                <h4 data-en="Hand-Drip Coffee" data-ja="ハンドドリップ">ハンドドリップ</h4>
+                                <p data-en="Carefully selected beans, brewed one cup at a time" data-ja="厳選した豆を一杯ずつ丁寧に抽出">厳選した豆を一杯ずつ丁寧に抽出</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🍽️</div>
+                            <div>
+                                <h4 data-en="Homemade Lunch" data-ja="手作りランチ">手作りランチ</h4>
+                                <p data-en="Fresh, seasonal plates made with love daily" data-ja="毎日心を込めて作る、旬の食材のプレート">毎日心を込めて作る、旬の食材のプレート</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🌿</div>
+                            <div>
+                                <h4 data-en="Cozy Atmosphere" data-ja="居心地の良い空間">居心地の良い空間</h4>
+                                <p data-en="Warm wood, soft light, and the scent of fresh coffee" data-ja="温かい木材、柔らかな光、そしてコーヒーの香り">温かい木材、柔らかな光、そしてコーヒーの香り</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Our Menu" data-ja="メニュー">メニュー</span>
+                <h2 class="section-title" data-en="Handcrafted with Heart" data-ja="心を込めた手作りメニュー">心を込めた手作りメニュー</h2>
+                <p class="section-desc" data-en="From specialty coffee to seasonal lunch plates & matcha desserts" data-ja="スペシャルティコーヒーから季節のランチプレート、抹茶デザートまで">スペシャルティコーヒーから季節のランチプレート、抹茶デザートまで</p>
+            </div>
+            <div class="menu-card reveal special-highlight" id="daily-special-container" style="display: none;">
+    <div class="menu-card-image">
+        <img src="" id="special-img" alt="Today's Special">
+        <div class="menu-card-badge dessert" data-en="Today's Special" data-ja="本日の限定">本日の限定</div>
+    </div>
+    <div class="menu-card-body">
+        <h3 id="special-title">Loading...</h3>
+        <p id="special-desc"></p>
+        <div class="menu-price">
+            <span id="special-price"></span>
+        </div>
+    </div>
+</div>
+            <div class="menu-grid">
+                <!-- Coffee -->
+                <div class="menu-card reveal">
+                    <div class="menu-card-image">
+                        <img src="images/coffee.png" alt="Cafe KIKUYA latte art coffee">
+                        <div class="menu-card-badge" data-en="Popular" data-ja="人気">人気</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 data-en="Specialty Coffee" data-ja="スペシャルティコーヒー">スペシャルティコーヒー</h3>
+                        <p data-en="Hand-drip, latte, cappuccino, espresso — crafted from carefully selected single-origin beans roasted in Fukuoka." data-ja="ハンドドリップ、ラテ、カプチーノ、エスプレッソ — 福岡で焙煎したシングルオリジンの厳選豆を使用。">ハンドドリップ、ラテ、カプチーノ、エスプレッソ — 福岡で焙煎したシングルオリジンの厳選豆を使用。</p>
+                        <div class="menu-price">
+                            <span data-en="From ¥450" data-ja="¥450〜">¥450〜</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Lunch -->
+                <div class="menu-card reveal">
+                    <div class="menu-card-image">
+                        <img src="images/lunch.png" alt="Cafe KIKUYA lunch plate">
+                        <div class="menu-card-badge lunch" data-en="Lunch" data-ja="ランチ">ランチ</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 data-en="Lunch Plates" data-ja="ランチプレート">ランチプレート</h3>
+                        <p data-en="Daily homemade lunch plates featuring katsu sandwiches, seasonal curry, and fresh salads — generous portions with a drink set available." data-ja="カツサンドや季節のカレー、新鮮なサラダなど、日替わりの手作りランチプレート。ドリンクセットもあります。">カツサンドや季節のカレー、新鮮なサラダなど、日替わりの手作りランチプレート。ドリンクセットもあります。</p>
+                        <div class="menu-price">
+                            <span data-en="From ¥900" data-ja="¥900〜">¥900〜</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dessert -->
+                <div class="menu-card reveal">
+                    <div class="menu-card-image">
+                        <img src="images/matcha.png" alt="Cafe KIKUYA matcha tiramisu">
+                        <div class="menu-card-badge dessert" data-en="Seasonal" data-ja="季節限定">季節限定</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 data-en="Matcha & Sweets" data-ja="抹茶とスイーツ">抹茶とスイーツ</h3>
+                        <p data-en="Matcha tiramisu, homemade cheesecake, seasonal fruit tarts — the perfect pairing with your afternoon coffee." data-ja="抹茶ティラミス、自家製チーズケーキ、季節のフルーツタルト — 午後のコーヒーにぴったりのお供。">抹茶ティラミス、自家製チーズケーキ、季節のフルーツタルト — 午後のコーヒーにぴったりのお供。</p>
+                        <div class="menu-price">
+                            <span data-en="From ¥500" data-ja="¥500〜">¥500〜</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Gallery" data-ja="ギャラリー">ギャラリー</span>
+                <h2 class="section-title" data-en="Moments at KIKUYA" data-ja="KIKUYAのひととき">KIKUYAのひととき</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-large reveal" data-index="0">
+                    <img src="images/hero.png" alt="Cafe KIKUYA warm interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="Warm interior bathed in sunlight" data-ja="日差しに包まれた温かい店内">日差しに包まれた温かい店内</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-index="1">
+                    <img src="images/coffee.png" alt="Latte art at Cafe KIKUYA" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="Handcrafted latte art" data-ja="心を込めたラテアート">心を込めたラテアート</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-index="2">
+                    <img src="images/exterior.png" alt="Cafe KIKUYA exterior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="Our charming storefront" data-ja="趣のある外観">趣のある外観</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-index="3">
+                    <img src="images/lunch.png" alt="Lunch plate at Cafe KIKUYA" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="Today's lunch plate" data-ja="本日のランチプレート">本日のランチプレート</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-index="4">
+                    <img src="images/matcha.png" alt="Matcha tiramisu dessert" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="Matcha tiramisu" data-ja="抹茶ティラミス">抹茶ティラミス</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-index="5">
+                    <img src="images/counter.png" alt="Cafe KIKUYA barista at counter" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="Our barista crafting your cup" data-ja="バリスタがあなたの一杯を">バリスタがあなたの一杯を</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous">&#8249;</button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">&#8250;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- Access Section -->
+    <section class="section access" id="access">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Access" data-ja="アクセス">アクセス</span>
+                <h2 class="section-title" data-en="Find Us in Fukuoka" data-ja="福岡でお待ちしております">福岡でお待ちしております</h2>
+            </div>
+            <div class="access-grid">
+                <div class="access-map reveal">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.5!2d130.4!3d33.59!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDM1JzI0LjAiTiAxMzDCsDI0JzAwLjAiRQ!5e0!3m2!1sen!2sjp!4v1700000000000"
+                        width="100%" height="400"
+                        style="border:0; border-radius: 16px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="access-info reveal">
+                    <div class="access-card">
+                        <div class="access-item">
+                            <div class="access-icon">📍</div>
+                            <div>
+                                <h4 data-en="Address" data-ja="住所">住所</h4>
+                                <p data-en="Fukuoka City, Fukuoka Prefecture, Japan" data-ja="福岡県福岡市">福岡県福岡市</p>
+                                <p class="access-detail" data-en="Near Tenjin / Yakuin area" data-ja="天神・薬院エリア付近">天神・薬院エリア付近</p>
+                            </div>
+                        </div>
+                        <div class="access-item">
+                            <div class="access-icon">🕐</div>
+                            <div>
+                                <h4 data-en="Hours" data-ja="営業時間">営業時間</h4>
+                                <p>11:00 – 18:00</p>
+                                <p class="access-detail" data-en="Closed on Sundays & Holidays" data-ja="日曜・祝日定休">日曜・祝日定休</p>
+                            </div>
+                        </div>
+                        <div class="access-item">
+                            <div class="access-icon">🚃</div>
+                            <div>
+                                <h4 data-en="By Train" data-ja="電車でお越しの方">電車でお越しの方</h4>
+                                <p data-en="5 min walk from Yakuin Station (Nishitetsu Line)" data-ja="西鉄薬院駅から徒歩5分">西鉄薬院駅から徒歩5分</p>
+                            </div>
+                        </div>
+                        <div class="access-item">
+                            <div class="access-icon">📱</div>
+                            <div>
+                                <h4 data-en="Follow Us" data-ja="フォローしてね">フォローしてね</h4>
+                                <a href="https://www.instagram.com/cafekikuya2019" target="_blank" rel="noopener" class="instagram-link">
+                                    @cafekikuya2019
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Travelers Section -->
+    <section class="section travelers" id="travelers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="For Travelers" data-ja="旅行者の方へ">旅行者の方へ</span>
+                <h2 class="section-title" data-en="Welcome to Fukuoka!" data-ja="福岡へようこそ！">福岡へようこそ！</h2>
+                <p class="section-desc" data-en="Visiting Fukuoka? We'd love to be a part of your trip. Here's what you need to know." data-ja="福岡を訪れていますか？あなたの旅の一部になれたら嬉しいです。">福岡を訪れていますか？あなたの旅の一部になれたら嬉しいです。</p>
+            </div>
+            <div class="traveler-grid">
+                <div class="traveler-card reveal">
+                    <div class="traveler-icon">🗣️</div>
+                    <h3 data-en="English Menu Available" data-ja="英語メニューあり">英語メニューあり</h3>
+                    <p data-en="We have an English menu and our staff will do their best to help you order. Point-and-order is also welcome!" data-ja="英語メニューをご用意しています。指差し注文も大歓迎です！">英語メニューをご用意しています。指差し注文も大歓迎です！</p>
+                </div>
+                <div class="traveler-card reveal">
+                    <div class="traveler-icon">💳</div>
+                    <h3 data-en="Cash & Card OK" data-ja="現金・カード対応">現金・カード対応</h3>
+                    <p data-en="We accept cash (Japanese Yen) and major credit cards. IC cards (Suica, ICOCA) also accepted." data-ja="現金（日本円）と主要クレジットカードに対応。交通系ICカード（Suica、ICOCA）も使えます。">現金（日本円）と主要クレジットカードに対応。交通系ICカード（Suica、ICOCA）も使えます。</p>
+                </div>
+                <div class="traveler-card reveal">
+                    <div class="traveler-icon">📶</div>
+                    <h3 data-en="Free Wi-Fi" data-ja="無料Wi-Fi">無料Wi-Fi</h3>
+                    <p data-en="Enjoy free Wi-Fi during your visit. Perfect for planning your next stop while sipping coffee." data-ja="ご来店中は無料Wi-Fiをご利用いただけます。コーヒーを飲みながら次の目的地を計画するのにぴったり。">ご来店中は無料Wi-Fiをご利用いただけます。コーヒーを飲みながら次の目的地を計画するのにぴったり。</p>
+                </div>
+                <div class="traveler-card reveal">
+                    <div class="traveler-icon">🏯</div>
+                    <h3 data-en="Nearby Attractions" data-ja="近くの観光スポット">近くの観光スポット</h3>
+                    <p data-en="Canal City Hakata (15 min), Ohori Park (10 min), Tenjin Shopping (5 min), Kushida Shrine (20 min), Hakata Ramen Street (15 min)." data-ja="キャナルシティ博多（15分）、大濠公園（10分）、天神ショッピング（5分）、櫛田神社（20分）、博多ラーメン街（15分）。">キャナルシティ博多（15分）、大濠公園（10分）、天神ショッピング（5分）、櫛田神社（20分）、博多ラーメン街（15分）。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram CTA -->
+    <section class="section instagram-cta">
+        <div class="container">
+            <div class="insta-banner reveal">
+                <div class="insta-content">
+                    <span class="insta-icon">📸</span>
+                    <h2 data-en="Follow Our Daily Life" data-ja="日々の様子をフォロー">日々の様子をフォロー</h2>
+                    <p data-en="See our latest menu, seasonal specials, and behind-the-scenes moments on Instagram." data-ja="最新のメニュー、季節限定メニュー、裏側の様子をInstagramでチェック。">最新のメニュー、季節限定メニュー、裏側の様子をInstagramでチェック。</p>
+                    <a href="https://www.instagram.com/cafekikuya2019" target="_blank" rel="noopener" class="btn btn-insta">
+                        <span>@cafekikuya2019</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">KIKUYA</span>
+                        <span class="logo-sub">café</span>
+                    </div>
+                    <p data-en="A cozy cafe in the heart of Fukuoka, Japan. Serving handcrafted coffee and homemade food since 2019." data-ja="福岡の街に佇む、こだわりのカフェ。2019年からハンドドリップコーヒーと手作り料理をお届けしています。">福岡の街に佇む、こだわりのカフェ。2019年からハンドドリップコーヒーと手作り料理をお届けしています。</p>
+                </div>
+                <div class="footer-hours">
+                    <h4 data-en="Hours" data-ja="営業時間">営業時間</h4>
+                    <ul>
+                        <li><span data-en="Mon – Sat" data-ja="月〜土">月〜土</span> <strong>11:00 – 18:00</strong></li>
+                        <li><span data-en="Sunday" data-ja="日曜">日曜</span> <strong data-en="Closed" data-ja="定休日">定休日</strong></li>
+                        <li><span data-en="Holidays" data-ja="祝日">祝日</span> <strong data-en="Closed" data-ja="定休日">定休日</strong></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 data-en="Contact" data-ja="お問い合わせ">お問い合わせ</h4>
+                    <ul>
+                        <li>
+                            <a href="https://www.instagram.com/cafekikuya2019" target="_blank" rel="noopener">
+                                📷 Instagram
+                            </a>
+                        </li>
+                        <li>
+                            <span>📍 <span data-en="Fukuoka City, Japan" data-ja="福岡市">福岡市</span></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2019 – 2026 Cafe KIKUYA. <span data-en="All rights reserved." data-ja="All rights reserved.">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
